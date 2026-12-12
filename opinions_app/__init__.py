@@ -6,7 +6,6 @@ from settings import Config
 app = Flask(__name__)
 app.config['SECRET_KEY'] = Config.SECRET_KEY
 app.config['SQLALCHEMY_DATABASE_URI'] = Config.SQLALCHEMY_DATABASE_URI
-# app.config.from_object(Config) протестить вместо верхних двух
 db = SQLAlchemy(app)
 migrate = Migrate(app, db)
 
